@@ -4,8 +4,8 @@ import signal
 import sys
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
-VERSION = "Version 1"
-COLOUR = "#2563eb"  # blue
+VERSION = "Version 2"
+COLOUR = "#15803d"  # green
 PORT = 8000
 
 PAGE = f"""<!doctype html>
